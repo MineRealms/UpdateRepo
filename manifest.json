@@ -1,5 +1,5 @@
 {
-  "version": "20261206-1845",
+  "version": "20261206-1927",
   "name": "Society Sunlit Valley",
   "changelog": "",
   "ignore": [],
@@ -1461,8 +1461,15 @@
     {
       "path": "versions/Society Sunlit Valley/config/sunlitindustry-debug.toml",
       "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_config_sunlitindustry-debug.toml",
-      "sha256": "e1f363dd5a808358a53f86bee3dccfdfcc9df27d806b8b0ed0add8d301aeabbb",
-      "size": 232,
+      "sha256": "5db4fb3642041447b686533cd56de27964f4e43338cb2a3e9e36b3cd6ef82257",
+      "size": 225,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/config/sunlitindustry-golem-performance.toml",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_config_sunlitindustry-golem-performance.toml",
+      "sha256": "43cc5bc72fd2260ef09efbc9eca94df7a60f969fa2b2663bdbe3fa08a3e657dd",
+      "size": 107,
       "side": "both"
     },
     {
@@ -5122,8 +5129,8 @@
     {
       "path": "versions/Society Sunlit Valley/mods/sunlit-industry-compat-1.20.1-0.8.3.jar",
       "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_mods_sunlit-industry-compat-1.20.1-0.8.3.jar",
-      "sha256": "814589abfc48f59230da50143d95447331b9d796dfa7c8a75f2fae9ccaa11228",
-      "size": 891886,
+      "sha256": "843a4a4ac52a4e08e44b0a65fd63ed4bcca3b2ec85186d6af9de901ea8732826",
+      "size": 893867,
       "side": "both"
     },
     {
