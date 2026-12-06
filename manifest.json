@@ -1,5 +1,5 @@
 {
-  "version": "20261206-2011",
+  "version": "20261206-2026",
   "name": "Society Sunlit Valley",
   "changelog": "",
   "ignore": [],
@@ -4919,8 +4919,8 @@
     {
       "path": "versions/Society Sunlit Valley/mods/SignPicture-Rebornified-1.0.0.jar",
       "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_mods_SignPicture-Rebornified-1.0.0.jar",
-      "sha256": "496485cee891852d11eae54aa6fb7c3ba50c77f468bb3b864905499911deb986",
-      "size": 347328,
+      "sha256": "d730a827f4047751591dd39897b00ef17367273b2497f25efab7ec4084802344",
+      "size": 347366,
       "side": "both"
     },
     {
