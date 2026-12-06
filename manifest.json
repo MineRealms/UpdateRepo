@@ -1,5 +1,5 @@
 {
-  "version": "20261206-2004",
+  "version": "20261206-2011",
   "name": "Society Sunlit Valley",
   "changelog": "",
   "ignore": [],
@@ -1636,8 +1636,8 @@
     {
       "path": "versions/Society Sunlit Valley/kubejs/config/sunlit-boss-awakening.json",
       "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_config_sunlit-boss-awakening.json",
-      "sha256": "6fa5564b5ec6718f42242e182957a2543495aec2b68d26efdb366fc3fafcd640",
-      "size": 6606,
+      "sha256": "7f58b9afaf8838a0d8f84e3a7abac08688cc3632ed6197d7929c79b68c6a3512",
+      "size": 6090,
       "side": "both"
     },
     {
