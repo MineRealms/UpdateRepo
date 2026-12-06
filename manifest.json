@@ -1,66 +1,8 @@
 {
-  "version": "20261120-2236",
+  "version": "20261206-1845",
   "name": "Society Sunlit Valley",
   "changelog": "",
-  "ignore": [
-    "versions/Society Sunlit Valley/manifest.json",
-    "versions/Society Sunlit Valley/config/everycomp-entries.toml",
-    "versions/Society Sunlit Valley/config/fabric/indigo-renderer.properties",
-    "versions/Society Sunlit Valley/config/jade/plugins.json",
-    "versions/Society Sunlit Valley/config/jade/sort-order.json",
-    "versions/Society Sunlit Valley/config/jei/client/recipe-category-sort-order.ini",
-    "versions/Society Sunlit Valley/config/oculus.properties",
-    "versions/Society Sunlit Valley/config/packetfixer.properties",
-    "versions/Society Sunlit Valley/config/astralsorcery-client.toml",
-    "versions/Society Sunlit Valley/config/astralsorcery-common.toml",
-    "versions/Society Sunlit Valley/config/attributefix.json",
-    "versions/Society Sunlit Valley/config/biomespawnpoint/spawnbiomes.txt",
-    "versions/Society Sunlit Valley/config/connector.json",
-    "versions/Society Sunlit Valley/config/controllable-client.toml",
-    "versions/Society Sunlit Valley/config/cozycafe-common.toml",
-    "versions/Society Sunlit Valley/config/crash_assistant/config.toml",
-    "versions/Society Sunlit Valley/config/crash_assistant/crash_assistant_localization_overrides/README.md",
-    "versions/Society Sunlit Valley/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json",
-    "versions/Society Sunlit Valley/config/crash_assistant/modlist.json",
-    "versions/Society Sunlit Valley/config/crash_assistant/scripts/log_analysis/01_sunlit_known_issues.jexl",
-    "versions/Society Sunlit Valley/config/crash_assistant/scripts/startup/00_migrated_problematic_mods.jexl",
-    "versions/Society Sunlit Valley/config/embeddium-options.json",
-    "versions/Society Sunlit Valley/config/fml.toml",
-    "versions/Society Sunlit Valley/config/gtmfo.yaml",
-    "versions/Society Sunlit Valley/config/isorropia-common.toml",
-    "versions/Society Sunlit Valley/config/jade/jade.json",
-    "versions/Society Sunlit Valley/config/jei/client/default/jei-client.ini",
-    "versions/Society Sunlit Valley/config/jei/client/default/jei-colors.ini",
-    "versions/Society Sunlit Valley/config/jei/client/default/jei-debug.ini",
-    "versions/Society Sunlit Valley/config/jei/client/default/jei-mod-id-format.ini",
-    "versions/Society Sunlit Valley/config/jei/client/jei-client.ini",
-    "versions/Society Sunlit Valley/config/jei/client/jei-colors.ini",
-    "versions/Society Sunlit Valley/config/jei/client/jei-debug.ini",
-    "versions/Society Sunlit Valley/config/jei/client/jei-mod-id-format.ini",
-    "versions/Society Sunlit Valley/config/jei/recipe-category-sort-order.ini",
-    "versions/Society Sunlit Valley/config/l2_configs/l2screentracker-client.toml",
-    "versions/Society Sunlit Valley/config/l2_configs/l2screentracker-common.toml",
-    "versions/Society Sunlit Valley/config/l2_configs/l2tabs-client.toml",
-    "versions/Society Sunlit Valley/config/mett-common.toml",
-    "versions/Society Sunlit Valley/config/mezz_config/client/default/settings.ini",
-    "versions/Society Sunlit Valley/config/pollution-common.toml",
-    "versions/Society Sunlit Valley/config/SeasonHUD-client.toml",
-    "versions/Society Sunlit Valley/config/shouldersurfing-client.toml",
-    "versions/Society Sunlit Valley/config/sunlitmarket-common.toml",
-    "versions/Society Sunlit Valley/config/sunlitmarket-core.toml",
-    "versions/Society Sunlit Valley/config/sunlitmarket/deposit_values.json",
-    "versions/Society Sunlit Valley/config/tc4tweaks-client.toml",
-    "versions/Society Sunlit Valley/config/technom-common.toml",
-    "versions/Society Sunlit Valley/config/thaumadds-client.json",
-    "versions/Society Sunlit Valley/config/thaumcraft-client.toml",
-    "versions/Society Sunlit Valley/config/thaumcraft-worldgen.toml",
-    "versions/Society Sunlit Valley/config/thaumictinkerer-client.toml",
-    "versions/Society Sunlit Valley/config/tools/build_twilight_forest_chapter.py",
-    "versions/Society Sunlit Valley/config/tools/twilightforest_ids.md",
-    "versions/Society Sunlit Valley/config/twilightdelight-common.toml",
-    "versions/Society Sunlit Valley/config/twilightforest-common.toml",
-    "versions/Society Sunlit Valley/config/warptheory-common.toml"
-  ],
+  "ignore": [],
   "delete": [
     "versions/Society Sunlit Valley/mods/ae2wtlib-15.2.3-forge.jar",
     "versions/Society Sunlit Valley/mods/forbidden-magic-forge-0.574-1.20.1-port.0.1.0-20748.jar",
@@ -1063,9 +1005,9 @@
     },
     {
       "path": "versions/Society Sunlit Valley/config/ftbquests/quests/chapters/cataclysmancy.snbt",
-      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/phase4-20261109-cataclysmancy/versions_Society.Sunlit.Valley_config_ftbquests_quests_chapters_cataclysmancy.snbt",
-      "sha256": "3d2e4bab143422bf38aab6c6468329a144db90e090196917df13b3a190748c15",
-      "size": 11028,
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_config_ftbquests_quests_chapters_cataclysmancy.snbt",
+      "sha256": "81e94fd1e54825585098df5b23dc21ef9c122094e428f852c9519e488dbe3fa9",
+      "size": 11807,
       "side": "both"
     },
     {
@@ -1294,9 +1236,9 @@
     },
     {
       "path": "versions/Society Sunlit Valley/config/ftbquests/tools/build_cataclysmancy_chapter.py",
-      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/phase4-20261109-cataclysmancy/versions_Society.Sunlit.Valley_config_ftbquests_tools_build_cataclysmancy_chapter.py",
-      "sha256": "6746b524a4c164cd3b8596de40ac8aee14d396074a5f2ae5b8ddab9ce285ff28",
-      "size": 14053,
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_config_ftbquests_tools_build_cataclysmancy_chapter.py",
+      "sha256": "724bfe95d8edd272f9f92792d0c3243b1fe1c46c1937a6a41aeacad320d927a6",
+      "size": 14637,
       "side": "both"
     },
     {
@@ -1349,6 +1291,13 @@
       "side": "both"
     },
     {
+      "path": "versions/Society Sunlit Valley/config/ftbquests/tools/build_research_gate_overrides.py",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_config_ftbquests_tools_build_research_gate_overrides.py",
+      "sha256": "312c4eac3374af94427e0432aead6044c6eb1f87e4447e1c93f90727aa7b16f1",
+      "size": 5776,
+      "side": "both"
+    },
+    {
       "path": "versions/Society Sunlit Valley/config/ftbquests/tools/build_thaumic_addons_chapter.py",
       "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_config_ftbquests_tools_build_thaumic_addons_chapter.py",
       "sha256": "a214ee915fa6d579a6d5b1b814bc01df53a9fd3688927510d0cede630fcc97bb",
@@ -1371,9 +1320,9 @@
     },
     {
       "path": "versions/Society Sunlit Valley/config/ftbquests/tools/cataclysmancy_ids.json",
-      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/phase4-20261109-cataclysmancy/versions_Society.Sunlit.Valley_config_ftbquests_tools_cataclysmancy_ids.json",
-      "sha256": "29a2f1437879a4b3caca6452849e07dfeda2a9f640f48d9674f07467253a2dc1",
-      "size": 2663,
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_config_ftbquests_tools_cataclysmancy_ids.json",
+      "sha256": "4603a67761da3247f843e75e1ff06fa2d79df0447dd21e165511c21b4f7d8415",
+      "size": 2847,
       "side": "both"
     },
     {
@@ -1413,9 +1362,9 @@
     },
     {
       "path": "versions/Society Sunlit Valley/config/ftbquests/tools/industrial_quest_support.py",
-      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/phase4-20261108-industry-balance-2/versions_Society.Sunlit.Valley_config_ftbquests_tools_industrial_quest_support.py",
-      "sha256": "4418a5c5ef931411358f5256967178f5da7a8597d131317208dc8ccae8e41877",
-      "size": 11550,
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_config_ftbquests_tools_industrial_quest_support.py",
+      "sha256": "ac0285dc89b2107c3ff2cdfde15988ac1ed51e1c6c08d0487137cdac89a2c9f7",
+      "size": 11595,
       "side": "both"
     },
     {
@@ -1685,6 +1634,13 @@
       "side": "both"
     },
     {
+      "path": "versions/Society Sunlit Valley/kubejs/config/sunlit-boss-research-gate.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_config_sunlit-boss-research-gate.json",
+      "sha256": "ff6dbc4de40b01c9dfb88f56a497cd813822dff91fb030f123f6e9d91d401dd5",
+      "size": 3330,
+      "side": "both"
+    },
+    {
       "path": "versions/Society Sunlit Valley/kubejs/config/sunlit-industrial-infusion.json",
       "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_config_sunlit-industrial-infusion.json",
       "sha256": "12477c50b8bb838260ab8ffc9d20eefd9a3835a959be99d6e87d253026729df4",
@@ -1738,6 +1694,13 @@
       "url": "https://github.com/MineRealms/UpdateRepo/releases/download/phase4-20261108-industry-balance-2/versions_Society.Sunlit.Valley_kubejs_data_gcyr_tags_blocks_passes_flood_fill.json",
       "sha256": "46320b967c1d14475585c7c08c63d30be3f28b93f708eb358782d068b8ba629b",
       "size": 602,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/data/isorropia/thaumcraft/research/isorropia.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_isorropia_thaumcraft_research_isorropia.json",
+      "sha256": "d302c35940b67c7a26492ef2ca70d259e54fbb3ef8b0c187bf8c9f935a61c8d6",
+      "size": 100268,
       "side": "both"
     },
     {
@@ -1819,9 +1782,9 @@
     },
     {
       "path": "versions/Society Sunlit Valley/kubejs/data/society/thaumcraft/research/cataclysm.json",
-      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/phase4-20261108-industry-balance-2/versions_Society.Sunlit.Valley_kubejs_data_society_thaumcraft_research_cataclysm.json",
-      "sha256": "fc6e218d2c5b27228e219184775af3f74e4b6f6d518b8573c6e669bf16679625",
-      "size": 6689,
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_society_thaumcraft_research_cataclysm.json",
+      "sha256": "443798d828ef8e918ca0b2aa1cceedae83e68f9d6d4172873006ec1717ece44b",
+      "size": 6495,
       "side": "both"
     },
     {
@@ -1878,6 +1841,69 @@
       "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_society_worldgen_biome_umbra_barrens.json",
       "sha256": "7fcdd3e002fc9da490dcabee1bdc6c9468091d02c8d0672dd64e6c20bcc307e4",
       "size": 2106,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/data/technom/thaumcraft/research/coils.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_technom_thaumcraft_research_coils.json",
+      "sha256": "73ba18ffac9bd524e36bc56523b8a4cccb9a8e5f53602ec9b484dc7b4ab19b02",
+      "size": 1963,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/data/technom/thaumcraft/research/nodes_wands.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_technom_thaumcraft_research_nodes_wands.json",
+      "sha256": "f6c5f8242dbac6f369b8b0ae6d9e87ed2195c492de3e1799d407c002e79170f6",
+      "size": 9928,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/data/technom/thaumcraft/research/s2_machines.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_technom_thaumcraft_research_s2_machines.json",
+      "sha256": "c7a32897d44d819034cd7bd526d00396a97fde8047e48e331c65b1df6a37d165",
+      "size": 5199,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/data/technom/thaumcraft/research/s4_deep_tc.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_technom_thaumcraft_research_s4_deep_tc.json",
+      "sha256": "03e14b25196e125da911679d332a6666f3edeb80b03f9c80179adb25df350a20",
+      "size": 3558,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/data/thaumadds/thaumcraft/research/default.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_thaumadds_thaumcraft_research_default.json",
+      "sha256": "99b714b013ed8afbd264b918a84aef063a78289976c64c4367d415f8d6a7938d",
+      "size": 98287,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/data/thaumicbases/thaumcraft/research/core.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_thaumicbases_thaumcraft_research_core.json",
+      "sha256": "e4cc45c3df36755ad7246fcae610b513b33088210c76714c31b074a52627051c",
+      "size": 18894,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/data/thaumicbases/thaumcraft/research/revolver.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_thaumicbases_thaumcraft_research_revolver.json",
+      "sha256": "57a30cedf51ade46f1a823403661981dcf2d1fc3d395b47c8c3b134ce5a1d0ae",
+      "size": 26880,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/data/thaumicbases/thaumcraft/research/thaumonomicon.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_thaumicbases_thaumcraft_research_thaumonomicon.json",
+      "sha256": "2bf5b284950e572db3699e4b73c229baa0db5ab908caab3e45c1ceaf74f67e96",
+      "size": 199728,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/data/thaumictinkerer/thaumcraft/research/thaumic_tinkerer.json",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_thaumictinkerer_thaumcraft_research_thaumic_tinkerer.json",
+      "sha256": "febf71274ec41cf15c29976b6ce8f94f3e6e4b74101af24d7843556f02ebbce9",
+      "size": 106363,
       "side": "both"
     },
     {
@@ -2431,6 +2457,13 @@
       "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_server_scripts_tc_tcBossAndIndustrial.js",
       "sha256": "d2d7b38a5d4029a72b6c8b64004dfca07b4bce62eb8cb2058665cd020972ea9a",
       "size": 7620,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/server_scripts/tc/tcBossResearchGate.js",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_server_scripts_tc_tcBossResearchGate.js",
+      "sha256": "1ab68b1d2a2f4f032be400f9345d4291b5381a1d128fd4d8629d04bddc5ca3ef",
+      "size": 1640,
       "side": "both"
     },
     {
