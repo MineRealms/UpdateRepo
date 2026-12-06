@@ -1,5 +1,5 @@
 {
-  "version": "20261206-2026",
+  "version": "20261206-2029",
   "name": "Society Sunlit Valley",
   "changelog": "",
   "ignore": [],
@@ -1790,8 +1790,8 @@
     {
       "path": "versions/Society Sunlit Valley/kubejs/data/society/thaumcraft/research/cataclysm.json",
       "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_data_society_thaumcraft_research_cataclysm.json",
-      "sha256": "443798d828ef8e918ca0b2aa1cceedae83e68f9d6d4172873006ec1717ece44b",
-      "size": 6495,
+      "sha256": "2f2c0151377c31ed2256ee0415382a7315bcb66a24a3caae101edc278c5adaf3",
+      "size": 6435,
       "side": "both"
     },
     {
@@ -2475,9 +2475,16 @@
     },
     {
       "path": "versions/Society Sunlit Valley/kubejs/server_scripts/tc/tcCataclysm.js",
-      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/phase4-20261108-industry-balance-2/versions_Society.Sunlit.Valley_kubejs_server_scripts_tc_tcCataclysm.js",
-      "sha256": "cea12b9c021174686f4f13141286322a6a829c0b818345ca755eecda8e9f06f1",
-      "size": 2667,
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_server_scripts_tc_tcCataclysm.js",
+      "sha256": "c27f12973d741b9a1e3146631a736fd38c7b4aeccd772bba0d8d2d6330d98f97",
+      "size": 2166,
+      "side": "both"
+    },
+    {
+      "path": "versions/Society Sunlit Valley/kubejs/server_scripts/tc/tcRecipes.js",
+      "url": "https://github.com/MineRealms/UpdateRepo/releases/download/latest/versions_Society.Sunlit.Valley_kubejs_server_scripts_tc_tcRecipes.js",
+      "sha256": "3f0b1d755025b51e43a2e613510d66a29e6bbbc4c3c326ef7aef361cf6dae958",
+      "size": 2241,
       "side": "both"
     },
     {
